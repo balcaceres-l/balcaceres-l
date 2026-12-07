@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I'm Luis Felipe!<br>🎓 Software Engineering Student at Universidad Católica de El Salvador<br>📍 Santa Ana, El Salvador<br><br>💬 Soft Skills<br>✅ Bilingual — English & Spanish<br>✅ Strong communication<br>✅ Results-driven & goal-oriented<br>✅ Detail-oriented<br>✅ Fast learner<br>✅ Team player<br><br>🌐 Languages<br>🇸🇻 Spanish — Native<br>🇺🇸 English — Advanced<br><br>📫 Contact me<br>felipebalcaceressl@gmail.com
+👋 Hi, I'm Luis !<br>🎓 Software Engineering Student at Universidad Católica de El Salvador<br>📍 Santa Ana, El Salvador<br><br>💬 Soft Skills<br>✅ Bilingual — English & Spanish<br>✅ Strong communication<br>✅ Results-driven & goal-oriented<br>✅ Detail-oriented<br>✅ Fast learner<br>✅ Team player<br><br>🌐 Languages<br>🇸🇻 Spanish — Native<br>🇺🇸 English — Advanced<br><br>📫 Contact me<br>felipebalcaceressl@gmail.com
 
 
 ## 🌐 Socials:
